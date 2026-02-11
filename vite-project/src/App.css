@@ -1,0 +1,14 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+nav {
+  background-color: rgb(6, 43, 75);
+}
+.navLink {
+  color: white;
+  padding: 5px;
+}
